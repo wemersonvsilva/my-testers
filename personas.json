@@ -214,5 +214,23 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "bia",
+    "platform": "web",
+    "profile": "Analista de suporte, 29, usa o DEVCOS no celular entre atendimentos, tema escuro, pressa.",
+    "goal": "Abrir o quadro do projeto, criar e mover uma atividade e lançar horas nela pelo celular.",
+    "locale": "pt-BR",
+    "geo": [-23.5505, -46.6333],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+  },
+  {
+    "id": "rafael",
+    "platform": "web",
+    "profile": "Gerente de projetos, 48, iPhone pequeno, confere GMUDs e prazos no trajeto, movimento reduzido.",
+    "goal": "Encontrar atividades atrasadas e GMUDs em análise e entender o estado de cada uma pelo celular.",
+    "locale": "pt-BR",
+    "geo": [-25.4284, -49.2733],
+    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light", "reduce_motion": true}
   }
 ]
